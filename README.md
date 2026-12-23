@@ -1,7 +1,7 @@
 # Malay Delwadiya
 
 <div align="center">
-  <img src="assets/profile/header.svg" width="100%" alt="Malay Delwadiya — Full-Stack Software Engineer; backend, cloud and AI automation" />
+  <img src="assets/profile/static/header-roles.svg" width="100%" alt="Malay Delwadiya — Full-Stack Software Engineer; backend, cloud and AI automation" />
   <br/>
   <a href="https://www.linkedin.com/in/malay3031/"><strong>LinkedIn</strong></a> ·
   <a href="mailto:malaydelwadiya3031@gmail.com"><strong>Email</strong></a> ·
