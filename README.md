@@ -76,23 +76,23 @@ These are selected public prototypes and assessments. Professional client projec
 
 ## GitHub activity
 
-### Annual contribution history
+### 2026 contribution history
 
-[![Annual GitHub contribution calendars — 5,401 contributions in 2026, 154 in 2025 and 0 in 2024](assets/profile/static/annual-contributions.svg)](https://github.com/Malay5974?tab=overview)
+[![2026 GitHub contribution calendar — 5,401 contributions](assets/profile/static/annual-contributions.svg)](https://github.com/Malay5974?tab=overview&from=2026-12-01&to=2026-12-23)
 
-Static snapshot captured from my GitHub profile on 23 December 2026. The yearly charts show the activity visible in the signed-in profile (including private contributions where GitHub displays them), not a count of commits alone. The automated visuals below use the workflow token's narrower view.
-
-[2026 calendar](https://github.com/Malay5974?tab=overview&from=2026-12-01&to=2026-12-23) · [2025 calendar](https://github.com/Malay5974?tab=overview&from=2025-12-01&to=2025-12-31) · [2024 calendar](https://github.com/Malay5974?tab=overview&from=2024-12-01&to=2024-12-31)
+Static snapshot from my GitHub profile, captured 23 December 2026. These are contributions (including private activity where GitHub displays it), not necessarily individual commits.
 
 ### Contribution snake
 
-![Animated snake traversing the GitHub-visible contribution calendar](assets/profile/contribution-snake.svg)
+![Animated contribution snake traversing the verified 2026 calendar — 5,401 contributions](assets/profile/static/contribution-snake-2026.svg)
+
+The snake uses the same fixed 2026 calendar and remains animated without changing the historical data.
 
 ### 3D contribution calendar
 
 ![GitHub-visible contributions over the last year in an isometric calendar](assets/profile/contribution-3d.svg)
 
-The snake, 3D calendar and repository cards are generated from GitHub data by a scheduled workflow. The visualizations reflect the calendar visible to the workflow's GitHub token, not a measure of total professional output. [Official contribution calendar](https://github.com/Malay5974).
+The 3D calendar and repository cards continue to refresh from GitHub using a scheduled workflow. The 3D calendar reflects the narrower activity visible to the workflow token and is separate from the verified 2026 snapshot above. [Official contribution calendar](https://github.com/Malay5974).
 
 <details>
 <summary>Historical work timeline (separate from GitHub contributions)</summary>
