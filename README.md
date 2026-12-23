@@ -90,9 +90,9 @@ The snake uses the same fixed 2026 calendar and remains animated without changin
 
 ### 3D contribution calendar
 
-![GitHub-visible contributions over the last year in an isometric calendar](assets/profile/contribution-3d.svg)
+![2026 3D contribution calendar — 5,401 contributions](assets/profile/static/contribution-3d-2026.svg)
 
-The 3D calendar and repository cards continue to refresh from GitHub using a scheduled workflow. The 3D calendar reflects the narrower activity visible to the workflow token and is separate from the verified 2026 snapshot above. [Official contribution calendar](https://github.com/Malay5974).
+The 3D calendar uses the same verified 2026 contribution levels as the heatmap and snake. All three retain the fixed 23 December 2026 snapshot; repository cards continue to refresh from GitHub using a scheduled workflow. [Official contribution calendar](https://github.com/Malay5974).
 
 <details>
 <summary>Historical work timeline (separate from GitHub contributions)</summary>
