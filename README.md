@@ -76,6 +76,14 @@ These are selected public prototypes and assessments. Professional client projec
 
 ## GitHub activity
 
+### Annual contribution history
+
+[![Annual GitHub contribution calendars — 5,401 contributions in 2026, 154 in 2025 and 0 in 2024](assets/profile/static/annual-contributions.svg)](https://github.com/Malay5974?tab=overview)
+
+Static snapshot captured from my GitHub profile on 23 December 2026. The yearly charts show the activity visible in the signed-in profile (including private contributions where GitHub displays them), not a count of commits alone. The automated visuals below use the workflow token's narrower view.
+
+[2026 calendar](https://github.com/Malay5974?tab=overview&from=2026-12-01&to=2026-12-23) · [2025 calendar](https://github.com/Malay5974?tab=overview&from=2025-12-01&to=2025-12-31) · [2024 calendar](https://github.com/Malay5974?tab=overview&from=2024-12-01&to=2024-12-31)
+
 ### Contribution snake
 
 ![Animated snake traversing the GitHub-visible contribution calendar](assets/profile/contribution-snake.svg)
