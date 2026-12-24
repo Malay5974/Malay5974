@@ -78,7 +78,7 @@ These are selected public prototypes and assessments. Professional client projec
 
 ### 2026 contribution history
 
-[![2026 GitHub contribution calendar — 5,401 contributions](https://github.com/Malay5974/Malay5974/raw/f676f0adfa1a6b9702ec969435b0e605ea7866fc/assets/profile/static/annual-contributions.svg)](https://github.com/Malay5974?tab=overview&from=2026-12-01&to=2026-12-23)
+[![2026 GitHub contribution calendar — 5,401 contributions](assets/profile/static/annual-contributions-monochrome.svg)](https://github.com/Malay5974?tab=overview&from=2026-12-01&to=2026-12-23)
 
 Static snapshot from my GitHub profile, captured 23 December 2026. These are contributions (including private activity where GitHub displays it), not necessarily individual commits.
 
