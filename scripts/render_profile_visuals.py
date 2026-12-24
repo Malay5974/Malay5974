@@ -16,8 +16,8 @@ REPOS = {
     "kvrn-analysis": "Wind Decision Intelligence",
     "curated-match-review": "Curated Match Review",
 }
-BG, BORDER, TEXT, MUTED, TEAL = "#101010", "#404040", "#fafafa", "#b7b7b7", "#f0f0f0"
-COLORS = ["#292929", "#525252", "#888888", "#b8b8b8", "#f4f4f4"]
+BG, BORDER, TEXT, MUTED, TEAL = "#0d1b28", "#294152", "#eef5fa", "#a9bdca", "#69e3c2"
+COLORS = ["#253b49", "#185e59", "#238778", "#38b69a", "#83e9c3"]
 FONT = "system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif"
 MOTION = '<style>.still{display:none}@media (prefers-reduced-motion: reduce){.motion{display:none}.still{display:inline}}</style>'
 
@@ -129,16 +129,16 @@ def legend(x, y):
 def header():
     lines = ("Full-Stack Software Engineer", "Backend & Cloud Engineering", "AI & Workflow Automation")
     out = ('<defs><linearGradient id="gradient" x1="0" x2="1" y1="0" y2="1">'
-           '<stop stop-color="#111111"/><stop offset="1" stop-color="#202020"/></linearGradient>'
+           '<stop stop-color="#102638"/><stop offset="1" stop-color="#0b343b"/></linearGradient>'
            '<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">'
-           '<path d="M32 0H0V32" fill="none" stroke="#d0d0d0" stroke-opacity=".07"/></pattern></defs>'
+           '<path d="M32 0H0V32" fill="none" stroke="#b8d9dc" stroke-opacity=".07"/></pattern></defs>'
            '<rect width="1000" height="206" rx="16" fill="url(#gradient)"/>'
            '<rect width="1000" height="206" rx="16" fill="url(#grid)"/>'
-           '<circle cx="905" cy="65" r="146" fill="#ffffff" opacity=".055"/>'
-           '<circle cx="905" cy="65" r="104" fill="none" stroke="#ffffff" stroke-opacity=".17"/>'
-           '<circle cx="905" cy="65" r="74" fill="none" stroke="#ffffff" stroke-opacity=".17"/>'
-           '<path d="M851 118L905 42 959 118" stroke="#f0f0f0" stroke-width="3" fill="none" opacity=".7"/>'
-           '<rect x="48" y="37" width="44" height="4" rx="2" fill="#f0f0f0"/>'
+           '<circle cx="905" cy="65" r="146" fill="#55d6b0" opacity=".055"/>'
+           '<circle cx="905" cy="65" r="104" fill="none" stroke="#55d6b0" stroke-opacity=".17"/>'
+           '<circle cx="905" cy="65" r="74" fill="none" stroke="#55d6b0" stroke-opacity=".17"/>'
+           '<path d="M851 118L905 42 959 118" stroke="#69e3c2" stroke-width="3" fill="none" opacity=".7"/>'
+           '<rect x="48" y="37" width="44" height="4" rx="2" fill="#69e3c2"/>'
            + tag_text(48, 96, "Malay Delwadiya", 46, TEXT, 750)
            + tag_text(49, 175, "Building dependable software, end to end.", 16, MUTED)
            + MOTION)
@@ -184,11 +184,11 @@ def repository_card(name, repo):
     if len(lines)>2:
         lines = [lines[0],lines[1][:104]+"…"]
     language = str(repo.get("language") or "Not specified")[:42]
-    out = ('<rect x="24" y="25" width="5" height="102" rx="2.5" fill="#f0f0f0"/>'
+    out = ('<rect x="24" y="25" width="5" height="102" rx="2.5" fill="#69e3c2"/>'
            + tag_text(43,46,REPOS[name],25,TEXT,700)
            + tag_text(963,42,"PUBLIC REPOSITORY",11,TEAL,700,"end")
            + "".join(tag_text(44,72+i*20,line,15,MUTED) for i,line in enumerate(lines))
-           + '<circle cx="50" cy="119" r="5" fill="#f0f0f0"/>'
+           + '<circle cx="50" cy="119" r="5" fill="#69e3c2"/>'
            + tag_text(63,124,language,13,TEXT,500)
            + tag_text(961,124,f"Stars  {repo['stargazers_count']:,}     ·     Forks  {repo['forks_count']:,}",13,MUTED,500,"end"))
     return frame(1000,146,REPOS[name],f"{desc}; {language}; {repo['stargazers_count']} stars; {repo['forks_count']} forks.",out)
@@ -227,7 +227,7 @@ def snake(days, demo=False):
     # animateMotion follows equal-length adjacent moves (including row turns).
     out += '<g class="motion">'+"".join(overlays)
     for i,radius in reversed(list(enumerate([5.7,5.0,4.4,3.8,3.1]))):
-        out += (f'<circle r="{radius}" fill="{["#ffffff","#fafafa","#f4f4f4","#f0f0f0","#b8b8b8"][i]}" '
+        out += (f'<circle r="{radius}" fill="{["#f4fbf8","#e2fef0","#a9f5db","#69e3c2","#38b69a"][i]}" '
                 f'opacity="{1-i*.1}" visibility="hidden"><set attributeName="visibility" to="visible" begin="{i*.075:.3f}s" fill="freeze"/><animateMotion path="{d}" dur="{duration}s" '
                 f'begin="{i*.075:.3f}s" repeatCount="indefinite" calcMode="paced"/></circle>')
     out += '</g>'
@@ -248,8 +248,8 @@ def calendar_3d(days, demo=False):
         # Front, right and top faces. Tile pitch exceeds face width.
         out += (f'<g><title>{day}: {count} contributions</title>'
                 f'<path d="M{x} {top}h10v{h}h-10z" fill="{COLORS[level(count)]}"/>'
-                f'<path d="M{x+10} {top}l5 -4v{h}l-5 4z" fill="#222222"/>'
-                f'<path d="M{x} {top}l5 -4h10l-5 4z" fill="{COLORS[level(count)]}" stroke="#d4d4d4" stroke-opacity=".21" stroke-width=".5"/></g>')
+                f'<path d="M{x+10} {top}l5 -4v{h}l-5 4z" fill="#102f38"/>'
+                f'<path d="M{x} {top}l5 -4h10l-5 4z" fill="{COLORS[level(count)]}" stroke="#8bcfc0" stroke-opacity=".21" stroke-width=".5"/></g>')
     seen=set()
     for (c,r),(day,_) in sorted(grid.items()):
         key=(day.year,day.month)
