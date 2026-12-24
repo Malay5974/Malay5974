@@ -3,9 +3,9 @@
 <div align="center">
   <img src="assets/profile/static/header-roles.svg" width="100%" alt="Malay Delwadiya — Full-Stack Software Engineer; backend, cloud and AI automation" />
   <br/>
-  <a href="https://www.linkedin.com/in/malay3031/"><strong>LinkedIn</strong></a> ·
-  <a href="mailto:malaydelwadiya3031@gmail.com"><strong>Email</strong></a> ·
-  <a href="https://github.com/Malay5974?tab=repositories"><strong>Repositories</strong></a>
+  <a href="https://www.linkedin.com/in/malay3031/"><img src="assets/profile/static/button-linkedin.svg" width="124" height="40" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:malaydelwadiya3031@gmail.com"><img src="assets/profile/static/button-email.svg" width="104" height="40" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/Malay5974?tab=repositories"><img src="assets/profile/static/button-repositories.svg" width="150" height="40" alt="Repositories" /></a>
   <br/>
   Ahmedabad, India · Open to full-time remote opportunities
 </div>
@@ -93,15 +93,6 @@ The snake uses the same fixed 2026 calendar and remains animated without changin
 ![2026 3D contribution calendar — 5,401 contributions](assets/profile/static/contribution-3d-2026.svg)
 
 The 3D calendar uses the same verified 2026 contribution levels as the heatmap and snake. All three retain the fixed 23 December 2026 snapshot; repository cards continue to refresh from GitHub using a scheduled workflow. [Official contribution calendar](https://github.com/Malay5974).
-
-<details>
-<summary>Historical work timeline (separate from GitHub contributions)</summary>
-
-![Historical chart of verified mirror commits by original author month](assets/activity.svg)
-
-This existing chart summarizes verified historical mirror commits by their original author month. It is distinct from the official GitHub contribution calendar above.
-
-</details>
 
 ## Currently exploring
 
